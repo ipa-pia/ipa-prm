@@ -1,0 +1,19 @@
+docker-compose-simple.yml
+  s_c69dd203bb4549::t_bdaad3f45ee223 1-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d2c12a05f6bbba57d6173f61e1d5b228874dffca",
+  "prompts": {},
+  "sessions": {
+    "s_c69dd203bb4549": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2afba-4bae-72c1-bddf-ce9bb7e10a5d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xdewx <present150608@sina.com>"
+    }
+  }
+}
